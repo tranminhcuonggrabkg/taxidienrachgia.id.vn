@@ -83,7 +83,7 @@ h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 .5em; color: var(--heading); }
 
 /* ===== Hero ===== */
 .hero { position: relative; min-height: min(88vh, 760px); display: flex; align-items: center; color: #fff; overflow: hidden; }
-.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: zoom 18s ease-out forwards; }
+.hero-bg { position: absolute; inset: 0; width: 100%; height: 70%; object-fit: cover; animation: zoom 18s ease-out forwards; }
 .ani { animation: drive-in 1.5s cubic-bezier(.2,.75,.25,1) both; }
 .hero-overlay { position: absolute; inset: 0; background: linear-gradient(100deg, rgba(8,20,44,.88) 0%, rgba(8,20,44,.55) 50%, rgba(8,20,44,.1) 100%); }
 .hero-inner { position: relative; padding: 4rem 0; max-width: 1180px; }
@@ -93,6 +93,7 @@ h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 .5em; color: var(--heading); }
 .hero-lead { font-size: clamp(1rem, 1.6vw, 1.2rem); max-width: 56ch; opacity: .95; }
 .hero-lead em { color: var(--gold); font-style: normal; font-weight: 700; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.8rem 0 2.4rem; }
+.hero-gia { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.8rem 0 2.4rem; }
 .hero-badges { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; padding: 0; margin: 0; }
 .hero-badges:hover { display: flex; transform: translateY(-3px); animation: ring 1.6s infinite; }
 .hero-badges li { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); backdrop-filter: blur(6px); padding: .7em 1.2em; border-radius: 14px; display: flex; flex-direction: column; min-width: 110px; }
@@ -135,7 +136,7 @@ h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 .5em; color: var(--heading); }
 /* ===== Tours ===== */
 .routes { background: var(--bg-2); }
 .tour-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
-.tour-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .3s, box-shadow .3s; }
+.tour-card { background: (255,255,255,.0); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .3s, box-shadow .3s; }
 .tour-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
 .tour-card.featured { grid-column: span 2; }
 .tour-img { aspect-ratio: 4 / 3; overflow: hidden; }
