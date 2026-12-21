@@ -2,6 +2,7 @@
   "name": "taxidienrachgia",
   "version": "0.0.0",
   "private": true,
+  "remote": true,
   "scripts": {
     "deploy": "wrangler deploy",
     "dev": "wrangler dev",
